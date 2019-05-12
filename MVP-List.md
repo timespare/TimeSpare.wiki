@@ -1,5 +1,5 @@
 # MVP List
-TimeSpare is an hourly work listing/searching platform. It aimed to provide hourly work opportunities to individuals with specialties and availability. For example, a high school teacher could post a tutoring listing for $50/hour on every Saturday. 
+TimeSpare is an hourly work listing/searching platform. It is aimed to provide hourly work opportunities to individuals with specialties and availability. For example, a high school teacher could post a tutoring listing for $50/hour on every Saturday. 
 
 ## 1. Hosting on Heroku (5/13, 1 day)
 
