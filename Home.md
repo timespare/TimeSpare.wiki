@@ -1,4 +1,4 @@
-Welcome to the TimeSpare wiki!
+Welcome to the TimeSpare wiki! (under construction...)
 
 * [MVP List](https://github.com/yinglanou19/TimeSpare/wiki/MVP-List)
 * [Sample State](https://github.com/yinglanou19/TimeSpare/wiki/Sample-State)
