@@ -2,10 +2,12 @@
 {
     entitities:{
         user:{
-            id: 1,
-            username:"dragonfruit123",
-            background: "imsupercool",
-            imgUrl:"somecrazylongurlorsomethinglikethat"
+           1: {
+               id: 1,
+               username:"dragonfruit123",
+               background: "imsupercool",
+               imgUrl:"somecrazylongurlorsomethinglikethat"
+            }
         },
         listings:{
             2: {
