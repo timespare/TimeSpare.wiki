@@ -15,7 +15,7 @@ The following routes will be defined in `App`.
      * `UserShow`
 * `/listings`
      * `ListingIndex`
-* `/listings/create``
+* `/listings/create`
      * `ListingForm`
 * `/listings/:listingId`
      *  `ListingShow`
