@@ -17,7 +17,8 @@
                 endTime:"2019-05-22T17:00:00.000Z",
                 description:"I can teach K-12 kids how to solve math problems using a piano. ",
                 tags:["education","math","piano"],
-                creatorImgUrl:"supercrazylongurlissuperlong"
+                creatorImgUrl:"supercrazylongurlissuperlong",
+                price: 34
             }
         },
         bookings:{
