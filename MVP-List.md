@@ -35,5 +35,5 @@ It is aimed to provide hourly work opportunities to individuals with specific sk
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 7. Production README (5/10, 1 day)
+## 7. Production README (5/13, 1 day)
 
