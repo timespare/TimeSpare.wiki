@@ -1,5 +1,5 @@
-Welcome to the TimeSpare wiki! (under construction...)
-
+Welcome to the TimeSpare wiki! 
+Live Demo:
 https://time-spare.herokuapp.com/#/
 
 * [MVP List](https://github.com/yinglanou19/TimeSpare/wiki/MVP-List)
